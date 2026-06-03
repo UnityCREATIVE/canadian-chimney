@@ -1,0 +1,1597 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Canadian Chimney | WETT Certified Chimney Services — Vancouver Island, BC</title>
+<meta name="description" content="Vancouver Island's premier chimney sweep, WETT inspection, chimney repair and fireplace installation specialists. Family-owned in Ladysmith, BC. Serving Nanaimo, Cowichan Valley, Shawnigan Lake and First Nations communities."/>
+<meta name="keywords" content="chimney sweep, chimney cleaning, WETT inspection, chimney repair, fireplace installation, wood stove, Ladysmith, Nanaimo, Cowichan Valley, Shawnigan Lake, Vancouver Island, BC"/>
+<meta property="og:title" content="Canadian Chimney | WETT Certified Chimney Services"/>
+<meta property="og:description" content="Vancouver Island's premier chimney specialists. WETT Certified. Family-owned in Ladysmith, BC."/>
+<meta property="og:type" content="website"/>
+<meta property="og:url" content="https://www.canadianchimney.com/"/>
+<link rel="canonical" href="https://www.canadianchimney.com/"/>
+
+<!-- JSON-LD Structured Data for SEO + AI Crawlers -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "LocalBusiness",
+      "@id": "https://www.canadianchimney.com/#business",
+      "name": "Canadian Chimney",
+      "description": "Vancouver Island's premier chimney sweep, WETT inspection, chimney repair and fireplace installation company. Family-owned and operated in Ladysmith, BC.",
+      "url": "https://www.canadianchimney.com/",
+      "telephone": ["+1-250-800-2251", "+1-778-650-0230"],
+      "email": "info@canadianchimney.com",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "521 Short Close",
+        "addressLocality": "Ladysmith",
+        "addressRegion": "BC",
+        "postalCode": "V9G 1P3",
+        "addressCountry": "CA"
+      },
+      "areaServed": [
+        "Ladysmith, BC","Nanaimo, BC","Cowichan Valley, BC","Shawnigan Lake, BC",
+        "Duncan, BC","Chemainus, BC","Cedar, BC","Saltair, BC","Mill Bay, BC",
+        "Cobble Hill, BC","Cowichan Bay, BC","Maple Bay, BC","Crofton, BC",
+        "Yellow Point, BC","Cassidy, BC","South Wellington, BC"
+      ],
+      "hasCredential": "WETT Certified Comprehensive Inspector, System Advisor, Technician, Chimney Sweep",
+      "founder": {
+        "@type": "Person",
+        "name": "Ryan",
+        "jobTitle": "WETT Certified Comprehensive Inspector & System Advisor",
+        "description": "Former Director on WETT Inc's National Board of Directors and Chair of WETT's Technical Advocacy Committee"
+      },
+      "serviceType": [
+        "Chimney Sweep","Chimney Cleaning","WETT Inspection","Chimney Repair",
+        "Masonry Repair","Leak Repair","Wood Stove Installation","Fireplace Installation",
+        "Heat Shield Installation","Damper Repair","Fireplace Repair"
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "How often should I have my chimney swept?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "If you use your fireplace or wood stove regularly, annual chimney cleaning is recommended. If you don't know the history of your solid fuel burning appliance, we recommend having it inspected first and swept if needed."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What is a WETT inspection?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "WETT (Wood Energy Technology Transfer) inspections are standardized assessments of solid fuel burning systems. They are often required by insurance companies and for real estate transactions. Canadian Chimney's Ryan is a WETT Certified Comprehensive Inspector and former WETT National Board Director."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do you serve First Nations communities on Vancouver Island?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Canadian Chimney proudly serves First Nations communities across Vancouver Island. We understand the importance of safe heating systems and are experienced working with First Nations band offices and community members."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Are there rebates for replacing my old wood stove?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. The CVRD Community Wood Smoke Reduction Program offers rebates up to $2,350 for replacing old appliances with heat pumps, pellet stoves, or new EPA-certified wood stoves. The RDN offers a similar program for Nanaimo area residents."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+
+<style>
+/* ── RESET & BASE ─────────────────────────────────────────────────── */
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+html { scroll-behavior: smooth; }
+body {
+  background: #060606;
+  color: #fff;
+  font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+  cursor: none;
+  overflow-x: hidden;
+  line-height: 1.6;
+}
+a { text-decoration: none; color: inherit; }
+img { max-width: 100%; display: block; }
+
+/* ── CSS VARS ────────────────────────────────────────────────────── */
+:root {
+  --red: #ED1C24;
+  --gold: #CA912B;
+  --dark: #060606;
+  --dark2: #0e0e0e;
+  --dark3: #161616;
+  --white: #ffffff;
+  --white60: rgba(255,255,255,0.6);
+  --white30: rgba(255,255,255,0.3);
+  --white10: rgba(255,255,255,0.08);
+  --gold40: rgba(202,145,43,0.4);
+  --gold15: rgba(202,145,43,0.15);
+}
+
+/* ── CUSTOM CURSOR ──────────────────────────────────────────────── */
+#cursor {
+  position: fixed;
+  pointer-events: none;
+  z-index: 9999;
+  transform: translate(-50%, -100%);
+  transition: opacity 0.2s;
+  top: 0; left: 0;
+}
+
+/* ── NAV ─────────────────────────────────────────────────────────── */
+#nav {
+  position: fixed;
+  top: 0; left: 0; right: 0;
+  z-index: 1000;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 40px;
+  height: 60px;
+  background: rgba(6,6,6,0.95);
+  border-bottom: 1px solid var(--gold15);
+  backdrop-filter: blur(8px);
+}
+.nav-logo {
+  display: flex;
+  flex-direction: column;
+  line-height: 1;
+}
+.nav-logo .w1 { font-size: 13px; font-weight: 900; letter-spacing: 0.18em; text-transform: uppercase; color: #fff; }
+.nav-logo .w2 { font-size: 13px; font-weight: 900; letter-spacing: 0.18em; text-transform: uppercase; color: var(--gold); }
+.nav-links {
+  display: flex;
+  gap: 0;
+  align-items: center;
+}
+.nav-links a {
+  font-size: 8.5px;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--white60);
+  padding: 0 14px;
+  height: 60px;
+  display: flex;
+  align-items: center;
+  border-bottom: 2px solid transparent;
+  transition: color 0.2s, border-color 0.2s;
+  position: relative;
+}
+.nav-links a:hover, .nav-links a.active { color: #fff; border-bottom-color: var(--red); }
+.nav-links a.firstnations { color: var(--gold); }
+.nav-links a.firstnations:hover { color: #fff; border-bottom-color: var(--gold); }
+.nav-cta {
+  background: var(--red);
+  color: #fff !important;
+  font-size: 8.5px;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  padding: 9px 16px !important;
+  border-radius: 2px;
+  height: auto !important;
+  border-bottom: none !important;
+  margin-left: 10px;
+  transition: background 0.2s !important;
+}
+.nav-cta:hover { background: #c8161c !important; }
+.hamburger { display: none; flex-direction: column; gap: 5px; cursor: pointer; padding: 10px; }
+.hamburger span { width: 22px; height: 1.5px; background: #fff; display: block; transition: 0.3s; }
+
+/* ── PAGES ──────────────────────────────────────────────────────── */
+.page { display: none; min-height: 100vh; padding-top: 60px; }
+.page.active { display: block; }
+
+/* ── HOME PAGE ──────────────────────────────────────────────────── */
+#home {
+  display: none;
+  position: relative;
+  height: 100vh;
+  overflow: hidden;
+  padding-top: 0;
+}
+#home.active { display: block; }
+#homeCanvas {
+  position: absolute;
+  top: 0; left: 0;
+  width: 100%; height: 100%;
+}
+.home-scroll-hint {
+  position: absolute;
+  bottom: 22px;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 10;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+  opacity: 0.5;
+  animation: bounce 2s ease-in-out infinite;
+}
+@keyframes bounce { 0%,100%{transform:translateX(-50%) translateY(0)} 50%{transform:translateX(-50%) translateY(6px)} }
+.home-scroll-hint span { font-size: 7px; letter-spacing: 0.15em; text-transform: uppercase; color: var(--white60); }
+.home-scroll-hint svg { width: 16px; height: 16px; }
+
+.home-wett {
+  position: absolute;
+  bottom: 22px; left: 32px;
+  z-index: 10;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.home-wett img { height: 40px; filter: brightness(0) invert(1); opacity: 0.65; }
+.home-wett-text { font-size: 7.5px; font-weight: 700; letter-spacing: 0.13em; text-transform: uppercase; color: var(--gold); opacity: 0.7; line-height: 1.6; }
+.home-locations {
+  position: absolute;
+  bottom: 28px; right: 32px;
+  z-index: 10;
+  font-size: 7px;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: rgba(255,255,255,0.2);
+}
+
+/* ── SECTION STYLES ─────────────────────────────────────────────── */
+.section {
+  padding: 90px 60px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+.section-label {
+  font-size: 8.5px;
+  font-weight: 700;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--gold);
+  margin-bottom: 14px;
+}
+.section-title {
+  font-size: clamp(28px, 4vw, 52px);
+  font-weight: 900;
+  letter-spacing: -0.02em;
+  line-height: 1.05;
+  color: #fff;
+  margin-bottom: 20px;
+}
+.section-title em { color: var(--red); font-style: normal; }
+.section-title span { color: var(--gold); }
+.section-body {
+  font-size: 15px;
+  line-height: 1.75;
+  color: rgba(255,255,255,0.55);
+  max-width: 620px;
+}
+.divider {
+  height: 1px;
+  background: linear-gradient(90deg, transparent, var(--gold40), transparent);
+  margin: 0 60px;
+}
+
+/* ── SERVICE GRID ──────────────────────────────────────────────── */
+.services-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 1px;
+  background: var(--gold15);
+  border: 1px solid var(--gold15);
+  margin-top: 50px;
+}
+.service-card {
+  background: var(--dark);
+  padding: 36px 32px;
+  transition: background 0.25s;
+  cursor: pointer;
+  position: relative;
+  overflow: hidden;
+}
+.service-card::before {
+  content: '';
+  position: absolute;
+  bottom: 0; left: 0; right: 0;
+  height: 2px;
+  background: var(--red);
+  transform: scaleX(0);
+  transform-origin: left;
+  transition: transform 0.3s;
+}
+.service-card:hover { background: var(--dark3); }
+.service-card:hover::before { transform: scaleX(1); }
+.service-card-icon {
+  font-size: 26px;
+  margin-bottom: 16px;
+  display: block;
+}
+.service-card-title {
+  font-size: 13px;
+  font-weight: 800;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: #fff;
+  margin-bottom: 10px;
+}
+.service-card-body {
+  font-size: 13px;
+  line-height: 1.65;
+  color: rgba(255,255,255,0.45);
+}
+.service-card-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  margin-top: 18px;
+  font-size: 8.5px;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--gold);
+  transition: gap 0.2s;
+}
+.service-card:hover .service-card-link { gap: 10px; }
+
+/* ── CREDENTIALS STRIP ────────────────────────────────────────── */
+.creds-strip {
+  background: var(--dark2);
+  border-top: 1px solid var(--gold15);
+  border-bottom: 1px solid var(--gold15);
+  padding: 40px 60px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 30px;
+}
+.cred-item { text-align: center; }
+.cred-num {
+  font-size: 36px;
+  font-weight: 900;
+  color: var(--gold);
+  letter-spacing: -0.03em;
+  line-height: 1;
+}
+.cred-label {
+  font-size: 8px;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: rgba(255,255,255,0.4);
+  margin-top: 5px;
+}
+
+/* ── TWO-COL LAYOUT ───────────────────────────────────────────── */
+.two-col {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 60px;
+  align-items: center;
+}
+.two-col.reverse { direction: rtl; }
+.two-col.reverse > * { direction: ltr; }
+@media (max-width: 768px) { .two-col { grid-template-columns: 1fr; } }
+
+/* ── DARK PANEL ──────────────────────────────────────────────── */
+.dark-panel {
+  background: var(--dark2);
+  border: 1px solid var(--gold15);
+  padding: 40px;
+  position: relative;
+  overflow: hidden;
+}
+.dark-panel::before {
+  content: '';
+  position: absolute;
+  top: 0; left: 0;
+  width: 3px; height: 100%;
+  background: var(--red);
+}
+
+/* ── FAQ ─────────────────────────────────────────────────────── */
+.faq-item {
+  border-bottom: 1px solid var(--white10);
+  padding: 22px 0;
+}
+.faq-q {
+  font-size: 14px;
+  font-weight: 700;
+  color: #fff;
+  cursor: pointer;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  letter-spacing: 0.02em;
+}
+.faq-q .arrow { color: var(--gold); font-size: 18px; transition: transform 0.3s; }
+.faq-item.open .faq-q .arrow { transform: rotate(45deg); }
+.faq-a {
+  font-size: 13.5px;
+  line-height: 1.75;
+  color: rgba(255,255,255,0.5);
+  max-height: 0;
+  overflow: hidden;
+  transition: max-height 0.4s ease, padding 0.3s;
+}
+.faq-item.open .faq-a { max-height: 300px; padding-top: 14px; }
+
+/* ── LOCATIONS ────────────────────────────────────────────────── */
+.locations-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 1px;
+  background: var(--gold15);
+  border: 1px solid var(--gold15);
+  margin-top: 40px;
+}
+.location-card {
+  background: var(--dark);
+  padding: 28px 24px;
+  transition: background 0.2s;
+}
+.location-card:hover { background: var(--dark3); }
+.location-card-name {
+  font-size: 12px; font-weight: 800; letter-spacing: 0.1em;
+  text-transform: uppercase; color: #fff; margin-bottom: 8px;
+}
+.location-card-areas {
+  font-size: 12px; line-height: 1.65; color: rgba(255,255,255,0.4);
+}
+.location-card-phone {
+  display: inline-flex; align-items: center; gap: 5px;
+  margin-top: 14px; font-size: 11px; font-weight: 700;
+  color: var(--gold); letter-spacing: 0.05em;
+}
+
+/* ── REBATES ─────────────────────────────────────────────────── */
+.rebate-card {
+  background: var(--dark2);
+  border: 1px solid var(--gold15);
+  padding: 32px;
+  margin-bottom: 1px;
+  display: flex;
+  align-items: flex-start;
+  gap: 24px;
+  transition: background 0.2s;
+}
+.rebate-card:hover { background: var(--dark3); }
+.rebate-amount {
+  font-size: 28px; font-weight: 900; color: var(--gold);
+  letter-spacing: -0.03em; white-space: nowrap; min-width: 90px;
+}
+.rebate-title { font-size: 13px; font-weight: 800; color: #fff; margin-bottom: 6px; letter-spacing: 0.05em; text-transform: uppercase; }
+.rebate-body { font-size: 13px; line-height: 1.65; color: rgba(255,255,255,0.45); }
+
+/* ── FIRST NATIONS PAGE ─────────────────────────────────────── */
+.fn-hero {
+  background: linear-gradient(135deg, #0a0600 0%, #060606 50%, #080400 100%);
+  padding: 80px 60px;
+  border-bottom: 1px solid var(--gold40);
+  position: relative;
+  overflow: hidden;
+}
+.fn-hero::before {
+  content: '';
+  position: absolute;
+  top: -100px; right: -100px;
+  width: 400px; height: 400px;
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(202,145,43,0.08) 0%, transparent 70%);
+}
+.fn-values {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 1px;
+  background: var(--gold15);
+  border: 1px solid var(--gold15);
+  margin-top: 50px;
+}
+.fn-value-card {
+  background: var(--dark);
+  padding: 32px 28px;
+  transition: background 0.2s;
+}
+.fn-value-card:hover { background: var(--dark3); }
+.fn-value-icon { font-size: 28px; margin-bottom: 14px; }
+.fn-value-title { font-size: 11px; font-weight: 800; letter-spacing: 0.12em; text-transform: uppercase; color: var(--gold); margin-bottom: 8px; }
+.fn-value-body { font-size: 13px; line-height: 1.7; color: rgba(255,255,255,0.45); }
+
+/* ── CONTACT PAGE ──────────────────────────────────────────── */
+.contact-grid {
+  display: grid;
+  grid-template-columns: 1fr 1.2fr;
+  gap: 60px;
+  align-items: start;
+}
+@media (max-width: 768px) { .contact-grid { grid-template-columns: 1fr; } }
+.contact-form input,
+.contact-form textarea,
+.contact-form select {
+  width: 100%;
+  background: var(--dark2);
+  border: 1px solid var(--gold15);
+  color: #fff;
+  font-family: inherit;
+  font-size: 13px;
+  padding: 14px 16px;
+  margin-bottom: 12px;
+  outline: none;
+  transition: border-color 0.2s;
+  border-radius: 0;
+  appearance: none;
+}
+.contact-form input::placeholder,
+.contact-form textarea::placeholder { color: rgba(255,255,255,0.25); }
+.contact-form input:focus,
+.contact-form textarea:focus,
+.contact-form select:focus { border-color: var(--gold); }
+.contact-form textarea { height: 120px; resize: vertical; }
+.contact-form select option { background: #111; }
+.btn-primary {
+  background: var(--red);
+  color: #fff;
+  border: none;
+  font-family: inherit;
+  font-size: 9px;
+  font-weight: 700;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  padding: 14px 28px;
+  cursor: pointer;
+  transition: background 0.2s;
+  display: inline-block;
+}
+.btn-primary:hover { background: #c8161c; }
+.btn-gold {
+  background: transparent;
+  color: var(--gold);
+  border: 1px solid var(--gold40);
+  font-family: inherit;
+  font-size: 9px;
+  font-weight: 700;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  padding: 13px 28px;
+  cursor: pointer;
+  transition: all 0.2s;
+  display: inline-block;
+}
+.btn-gold:hover { background: var(--gold); color: #000; }
+.contact-info-item {
+  display: flex; align-items: flex-start; gap: 16px;
+  padding: 20px 0; border-bottom: 1px solid var(--white10);
+}
+.contact-info-icon { font-size: 18px; margin-top: 2px; flex-shrink: 0; }
+.contact-info-label { font-size: 8px; font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase; color: var(--gold); margin-bottom: 4px; }
+.contact-info-value { font-size: 14px; color: #fff; }
+.contact-info-sub { font-size: 12px; color: rgba(255,255,255,0.4); margin-top: 2px; }
+
+/* ── FOOTER ──────────────────────────────────────────────────── */
+footer {
+  background: #030303;
+  border-top: 1px solid var(--gold15);
+  padding: 50px 60px 30px;
+}
+.footer-grid {
+  display: grid;
+  grid-template-columns: 1.5fr 1fr 1fr 1fr;
+  gap: 40px;
+  margin-bottom: 40px;
+}
+@media (max-width: 900px) { .footer-grid { grid-template-columns: 1fr 1fr; } }
+.footer-col-title {
+  font-size: 8.5px; font-weight: 700; letter-spacing: 0.15em;
+  text-transform: uppercase; color: var(--gold); margin-bottom: 16px;
+}
+.footer-links { display: flex; flex-direction: column; gap: 8px; }
+.footer-links a { font-size: 12.5px; color: rgba(255,255,255,0.4); transition: color 0.2s; }
+.footer-links a:hover { color: #fff; }
+.footer-bottom {
+  display: flex; justify-content: space-between; align-items: center;
+  flex-wrap: wrap; gap: 12px;
+  border-top: 1px solid var(--white10); padding-top: 24px;
+}
+.footer-bottom-left { font-size: 11px; color: rgba(255,255,255,0.25); }
+.footer-bottom-right { font-size: 11px; color: rgba(255,255,255,0.25); }
+
+/* ── PAGE HEADER (inner pages) ──────────────────────────────── */
+.page-header {
+  background: var(--dark2);
+  border-bottom: 1px solid var(--gold15);
+  padding: 50px 60px 40px;
+  position: relative;
+  overflow: hidden;
+}
+.page-header::after {
+  content: '';
+  position: absolute;
+  bottom: 0; left: 60px; width: 60px; height: 2px;
+  background: var(--red);
+}
+.page-header-label { font-size: 8px; font-weight: 700; letter-spacing: 0.2em; text-transform: uppercase; color: var(--gold); margin-bottom: 12px; }
+.page-header-title { font-size: clamp(24px, 3.5vw, 44px); font-weight: 900; letter-spacing: -0.02em; color: #fff; line-height: 1.1; }
+.page-header-sub { font-size: 14px; color: rgba(255,255,255,0.45); margin-top: 12px; max-width: 560px; line-height: 1.65; }
+
+/* ── INFO LIST ───────────────────────────────────────────────── */
+.info-list { list-style: none; margin-top: 20px; }
+.info-list li {
+  display: flex; align-items: flex-start; gap: 12px;
+  padding: 10px 0; border-bottom: 1px solid var(--white10);
+  font-size: 13.5px; color: rgba(255,255,255,0.55); line-height: 1.65;
+}
+.info-list li::before {
+  content: '—'; color: var(--red); font-weight: 700; flex-shrink: 0; margin-top: 1px;
+}
+
+/* ── TECH SPECS ──────────────────────────────────────────────── */
+.spec-table { width: 100%; border-collapse: collapse; margin-top: 24px; }
+.spec-table th {
+  text-align: left; font-size: 8px; font-weight: 700; letter-spacing: 0.14em;
+  text-transform: uppercase; color: var(--gold); padding: 10px 16px;
+  background: var(--dark2); border-bottom: 1px solid var(--gold15);
+}
+.spec-table td {
+  padding: 14px 16px; font-size: 13px; color: rgba(255,255,255,0.55);
+  border-bottom: 1px solid var(--white10);
+}
+.spec-table tr:hover td { background: var(--dark2); color: #fff; }
+
+/* ── MOBILE NAV ──────────────────────────────────────────────── */
+#mobileMenu {
+  display: none;
+  position: fixed;
+  top: 60px; left: 0; right: 0;
+  background: rgba(6,6,6,0.98);
+  border-bottom: 1px solid var(--gold15);
+  z-index: 999;
+  padding: 20px 0;
+  flex-direction: column;
+}
+#mobileMenu.open { display: flex; }
+#mobileMenu a {
+  padding: 12px 30px;
+  font-size: 11px; font-weight: 700; letter-spacing: 0.1em;
+  text-transform: uppercase; color: rgba(255,255,255,0.6);
+  border-bottom: 1px solid var(--white10);
+  transition: color 0.2s;
+}
+#mobileMenu a:hover { color: #fff; }
+#mobileMenu a.fn { color: var(--gold); }
+#mobileMenu .mobile-cta {
+  margin: 16px 30px 4px;
+  padding: 12px;
+  background: var(--red);
+  color: #fff;
+  text-align: center;
+  font-size: 9px; font-weight: 700; letter-spacing: 0.15em;
+  text-transform: uppercase;
+  border: none;
+}
+
+@media (max-width: 900px) {
+  .nav-links { display: none; }
+  .hamburger { display: flex; }
+  #nav { padding: 0 20px; }
+  .section { padding: 60px 24px; }
+  .page-header { padding: 40px 24px 32px; }
+  .page-header::after { left: 24px; }
+  .creds-strip { padding: 30px 24px; justify-content: center; }
+  .fn-hero { padding: 60px 24px; }
+  footer { padding: 40px 24px 24px; }
+  .footer-grid { grid-template-columns: 1fr 1fr; }
+  .home-wett { display: none; }
+  .home-locations { display: none; }
+  .divider { margin: 0 24px; }
+}
+
+/* ── SUBTLE NOISE TEXTURE OVERLAY ────────────────────────────── */
+body::after {
+  content: '';
+  position: fixed; top: 0; left: 0; right: 0; bottom: 0;
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='1'/%3E%3C/svg%3E");
+  opacity: 0.02;
+  pointer-events: none;
+  z-index: 9998;
+}
+
+/* ── UTILITY ─────────────────────────────────────────────────── */
+.gold { color: var(--gold); }
+.red  { color: var(--red); }
+.mt-8 { margin-top: 8px; }
+.mt-16 { margin-top: 16px; }
+.mt-24 { margin-top: 24px; }
+.mt-40 { margin-top: 40px; }
+.tag {
+  display: inline-block;
+  font-size: 7.5px; font-weight: 700; letter-spacing: 0.12em;
+  text-transform: uppercase; padding: 4px 10px;
+  border: 1px solid var(--gold40); color: var(--gold);
+  border-radius: 1px; margin-right: 6px; margin-bottom: 6px;
+}
+
+/* ── SCROLL REVEAL ───────────────────────────────────────────── */
+.reveal { opacity: 0; transform: translateY(24px); transition: opacity 0.6s ease, transform 0.6s ease; }
+.reveal.visible { opacity: 1; transform: translateY(0); }
+</style>
+</head>
+<body>
+
+<!-- ── CURSOR ─────────────────────────────────────────────────────────── -->
+<div id="cursor">
+  <svg width="26" height="38" viewBox="0 0 26 38" xmlns="http://www.w3.org/2000/svg">
+    <path d="M13 1 C11 5,5 9,4 16 C3 22,5 28,8 32 C10 35,11.5 37,13 38 C14.5 37,16 35,18 32 C21 28,23 22,22 16 C21 9,15 5,13 1Z" fill="#CA7010"/>
+    <path d="M13 4 C11.5 8,7 12,6 17 C5 23,7 28,10 32 C11 34,12 36,13 37 C14 36,15 34,16 32 C19 28,21 23,20 17 C19 12,14.5 8,13 4Z" fill="#ED1C24"/>
+    <path d="M13 8 C12 12,8.5 15,8 20 C7.5 25,9 29,11 33 C11.8 35,12.5 36.5,13 37 C13.5 36.5,14.2 35,15 33 C17 29,18.5 25,18 20 C17.5 15,14 12,13 8Z" fill="#FF7820"/>
+    <path d="M13 13 C12.3 17,10.5 20,10.5 24 C10.5 28,11.5 31.5,13 35 C14.5 31.5,15.5 28,15.5 24 C15.5 20,13.7 17,13 13Z" fill="#FFE060"/>
+    <circle cx="13" cy="2.5" r="2.2" fill="#FFF5C0" opacity="0.92"/>
+  </svg>
+</div>
+
+<!-- ── NAV ──────────────────────────────────────────────────────────── -->
+<nav id="nav" role="navigation" aria-label="Main navigation">
+  <div class="nav-logo" onclick="showPage('home')" style="cursor:pointer">
+    <span class="w1">Canadian</span>
+    <span class="w2">Chimney</span>
+  </div>
+  <div class="nav-links">
+    <a href="#" onclick="showPage('home');return false" class="active" id="nav-home">Home</a>
+    <a href="#" onclick="showPage('sweeps');return false" id="nav-sweeps">Sweeps</a>
+    <a href="#" onclick="showPage('inspections');return false" id="nav-inspections">Inspections</a>
+    <a href="#" onclick="showPage('repairs');return false" id="nav-repairs">Repairs</a>
+    <a href="#" onclick="showPage('installs');return false" id="nav-installs">Installs</a>
+    <a href="#" onclick="showPage('shop');return false" id="nav-shop">Shop</a>
+    <a href="#" onclick="showPage('firstnations');return false" id="nav-firstnations" class="firstnations">First Nations</a>
+    <a href="#" onclick="showPage('contact');return false" id="nav-contact" class="nav-cta">Book Service ↗</a>
+  </div>
+  <div class="hamburger" id="hamburger" onclick="toggleMenu()" aria-label="Menu">
+    <span></span><span></span><span></span>
+  </div>
+</nav>
+
+<!-- Mobile menu -->
+<div id="mobileMenu">
+  <a href="#" onclick="showPage('home');toggleMenu();return false">Home</a>
+  <a href="#" onclick="showPage('sweeps');toggleMenu();return false">Sweeps</a>
+  <a href="#" onclick="showPage('inspections');toggleMenu();return false">Inspections</a>
+  <a href="#" onclick="showPage('repairs');toggleMenu();return false">Repairs</a>
+  <a href="#" onclick="showPage('installs');toggleMenu();return false">Installs</a>
+  <a href="#" onclick="showPage('shop');toggleMenu();return false">Shop</a>
+  <a href="#" onclick="showPage('firstnations');toggleMenu();return false" class="fn">First Nations</a>
+  <a href="#" onclick="showPage('contact');toggleMenu();return false" class="mobile-cta">Book Service ↗</a>
+</div>
+
+<!-- ══════════════════════════════════════════════════════════════════ -->
+<!-- HOME PAGE                                                         -->
+<!-- ══════════════════════════════════════════════════════════════════ -->
+<div id="home" class="page active">
+  <canvas id="homeCanvas"></canvas>
+  <div class="home-wett">
+    <img src="/mnt/user-data/uploads/WETT_Black_white_back.png" alt="WETT Certified — Wood Energy Technical Training"/>
+    <div class="home-wett-text">WETT Certified<br>Family Owned</div>
+  </div>
+  <div class="home-locations">Ladysmith · Nanaimo · Cowichan Valley · Shawnigan Lake</div>
+  <div class="home-scroll-hint">
+    <span>Explore</span>
+    <svg viewBox="0 0 16 16" fill="none" stroke="rgba(255,255,255,0.4)" stroke-width="1.5"><path d="M8 3v10M3 9l5 5 5-5"/></svg>
+  </div>
+</div>
+
+<!-- ══════════════════════════════════════════════════════════════════ -->
+<!-- SWEEPS PAGE                                                       -->
+<!-- ══════════════════════════════════════════════════════════════════ -->
+<div id="sweeps" class="page">
+  <div class="page-header">
+    <div class="page-header-label">Our Services</div>
+    <h1 class="page-header-title">Chimney Sweeps<br><em style="color:var(--red)">& Cleaning</em></h1>
+    <p class="page-header-sub">Professional chimney cleaning for fireplaces, wood stoves, and all solid fuel burning appliances. Serving Vancouver Island since day one.</p>
+  </div>
+  <div class="section reveal">
+    <div class="two-col">
+      <div>
+        <div class="section-label">What We Do</div>
+        <h2 class="section-title">The Art of a<br><span>Clean Chimney</span></h2>
+        <p class="section-body">A dirty chimney is one of the leading causes of house fires in Canada. Creosote — the tar-like byproduct of burning wood — accumulates inside your flue and can ignite without warning. Our thorough sweep removes creosote, blockages, debris, and animal nests from your entire chimney system.</p>
+        <ul class="info-list mt-24">
+          <li>Complete flue cleaning with professional rotary brushing systems</li>
+          <li>Creosote removal at all three stages of buildup</li>
+          <li>Firebox, smoke chamber, and damper inspection included</li>
+          <li>Cap and crown condition check</li>
+          <li>Before and after documentation on request</li>
+          <li>Clean work — drop cloths used, full cleanup on exit</li>
+        </ul>
+      </div>
+      <div class="dark-panel">
+        <div class="section-label">What is Creosote?</div>
+        <h3 style="font-size:20px;font-weight:800;color:#fff;margin-bottom:14px;line-height:1.2">The Hidden Fire Risk<br>in Every Chimney</h3>
+        <p style="font-size:13px;line-height:1.75;color:rgba(255,255,255,0.5);margin-bottom:16px">Creosote forms when smoke cools inside the flue and the unburned gases condense on the flue walls. It comes in three stages:</p>
+        <div style="margin-bottom:12px">
+          <div style="font-size:11px;font-weight:800;letter-spacing:0.1em;color:var(--gold);text-transform:uppercase;margin-bottom:4px">Stage 1 — Flaky</div>
+          <div style="font-size:12.5px;color:rgba(255,255,255,0.45);line-height:1.6">Light, dusty — easily brushed out during a standard sweep.</div>
+        </div>
+        <div style="margin-bottom:12px">
+          <div style="font-size:11px;font-weight:800;letter-spacing:0.1em;color:var(--gold);text-transform:uppercase;margin-bottom:4px">Stage 2 — Tar-Like</div>
+          <div style="font-size:12.5px;color:rgba(255,255,255,0.45);line-height:1.6">Hard, crunchy — requires professional tools and techniques.</div>
+        </div>
+        <div>
+          <div style="font-size:11px;font-weight:800;letter-spacing:0.1em;color:var(--red);text-transform:uppercase;margin-bottom:4px">Stage 3 — Glazed ⚠</div>
+          <div style="font-size:12.5px;color:rgba(255,255,255,0.45);line-height:1.6">Dense, shiny — extremely flammable. Requires specialized chemical treatment. Do not use your fireplace if stage 3 is present.</div>
+        </div>
+      </div>
+    </div>
+    <div style="margin-top:60px">
+      <div class="section-label">Recommended Frequency</div>
+      <table class="spec-table">
+        <thead>
+          <tr><th>Usage</th><th>Appliance Type</th><th>Recommended Sweep</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>Daily / Heavy</td><td>Wood stove, insert, open fireplace</td><td>Every season — annually minimum</td></tr>
+          <tr><td>Occasional</td><td>Fireplace, occasional wood stove</td><td>Every 1–2 years</td></tr>
+          <tr><td>Unknown history</td><td>Any solid fuel appliance</td><td>Inspection first, then sweep if needed</td></tr>
+          <tr><td>After chimney fire</td><td>Any</td><td>Immediately — do not use until inspected</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <div style="margin-top:50px;text-align:center">
+      <a href="#" onclick="showPage('contact');return false" class="btn-primary">Book a Chimney Sweep ↗</a>
+    </div>
+  </div>
+  <div class="divider"></div>
+</div>
+
+<!-- ══════════════════════════════════════════════════════════════════ -->
+<!-- INSPECTIONS PAGE                                                  -->
+<!-- ══════════════════════════════════════════════════════════════════ -->
+<div id="inspections" class="page">
+  <div class="page-header">
+    <div class="page-header-label">Inspections</div>
+    <h1 class="page-header-title">WETT Inspections<br><em style="color:var(--gold)">&amp; Chimney Assessments</em></h1>
+    <p class="page-header-sub">Led by Ryan — a WETT Certified Comprehensive Inspector, System Advisor, and former Director on WETT Inc's National Board of Directors.</p>
+  </div>
+  <div class="section reveal">
+    <div class="two-col">
+      <div>
+        <div class="section-label">What is a WETT Inspection?</div>
+        <h2 class="section-title">Canada's Standard<br>for <span>Solid Fuel Systems</span></h2>
+        <p class="section-body">WETT (Wood Energy Technology Transfer) is the national certification body for wood burning system professionals in Canada. A WETT inspection is the recognized standard for assessing the safety and compliance of fireplaces, wood stoves, inserts, and chimneys.</p>
+        <p class="section-body mt-16">Insurance companies, mortgage lenders, and real estate transactions frequently require a WETT certificate before coverage or sale can be completed.</p>
+        <ul class="info-list mt-24">
+          <li>Level 1 — Visual inspection of accessible areas</li>
+          <li>Level 2 — Full inspection including video scan of flue interior</li>
+          <li>Level 3 — Invasive inspection for serious concerns</li>
+          <li>WETT certificate issued upon successful completion</li>
+          <li>Accepted by all major Canadian insurance carriers</li>
+          <li>Required for most BC real estate transactions involving solid fuel appliances</li>
+        </ul>
+      </div>
+      <div>
+        <div class="dark-panel" style="margin-bottom:20px">
+          <div class="section-label">Ryan's Credentials</div>
+          <h3 style="font-size:18px;font-weight:800;color:#fff;margin-bottom:14px">Advanced WETT Certifications</h3>
+          <div style="display:flex;flex-wrap:wrap;gap:6px;margin-bottom:16px">
+            <span class="tag">Comprehensive Inspector</span>
+            <span class="tag">System Advisor</span>
+            <span class="tag">Technician</span>
+            <span class="tag">Chimney Sweep</span>
+          </div>
+          <p style="font-size:13px;line-height:1.7;color:rgba(255,255,255,0.45)">Ryan served as a Director on WETT Inc's National Board of Directors and was Chair of WETT's Technical Advocacy Committee — making Canadian Chimney one of the most technically qualified inspection services on Vancouver Island.</p>
+        </div>
+        <div class="dark-panel">
+          <div class="section-label">When You Need One</div>
+          <ul class="info-list">
+            <li>Buying or selling a home with a fireplace or wood stove</li>
+            <li>Renewing or obtaining home insurance</li>
+            <li>After any chimney fire, earthquake, or structural event</li>
+            <li>Unknown history of the appliance or flue</li>
+            <li>Recent renovation or chimney modification</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+    <div style="margin-top:50px;text-align:center">
+      <a href="#" onclick="showPage('contact');return false" class="btn-primary">Book a WETT Inspection ↗</a>
+    </div>
+  </div>
+</div>
+
+<!-- ══════════════════════════════════════════════════════════════════ -->
+<!-- REPAIRS PAGE                                                      -->
+<!-- ══════════════════════════════════════════════════════════════════ -->
+<div id="repairs" class="page">
+  <div class="page-header">
+    <div class="page-header-label">Repairs</div>
+    <h1 class="page-header-title">Chimney &amp; Fireplace<br><em style="color:var(--red)">Repair Services</em></h1>
+    <p class="page-header-sub">From masonry restoration to damper repair and leak waterproofing — we diagnose and fix the full range of chimney and fireplace issues.</p>
+  </div>
+  <div class="section reveal">
+    <div class="services-grid">
+      <div class="service-card">
+        <span class="service-card-icon">🧱</span>
+        <div class="service-card-title">Masonry Repair</div>
+        <p class="service-card-body">Repointing, spalling brick repair, crown rebuilding, and full chimney masonry restoration. Stop water infiltration before it causes structural damage.</p>
+        <span class="service-card-link">Learn More →</span>
+      </div>
+      <div class="service-card">
+        <span class="service-card-icon">💧</span>
+        <div class="service-card-title">Chimney Leak Repair</div>
+        <p class="service-card-body">Water is the chimney's worst enemy. We identify and waterproof the source — whether it's the flashing, crown, cap, or masonry itself.</p>
+        <span class="service-card-link">Learn More →</span>
+      </div>
+      <div class="service-card">
+        <span class="service-card-icon">🔥</span>
+        <div class="service-card-title">Fireplace Repairs</div>
+        <p class="service-card-body">Firebox liner repairs, smoke chamber restoration, and full fireplace rebuilds. We also diagnose and resolve smoking fireplace problems.</p>
+        <span class="service-card-link">Learn More →</span>
+      </div>
+      <div class="service-card">
+        <span class="service-card-icon">⚙️</span>
+        <div class="service-card-title">Damper Repairs</div>
+        <p class="service-card-body">A faulty damper wastes energy and lets weather into your home. We repair or replace throat dampers and install energy-efficient top-mount dampers.</p>
+        <span class="service-card-link">Learn More →</span>
+      </div>
+      <div class="service-card">
+        <span class="service-card-icon">🏠</span>
+        <div class="service-card-title">Flue Liner Repair</div>
+        <p class="service-card-body">Cracked or deteriorated flue liners are a serious fire and CO hazard. We reline chimneys with stainless steel or cast-in-place liner systems.</p>
+        <span class="service-card-link">Learn More →</span>
+      </div>
+      <div class="service-card">
+        <span class="service-card-icon">🌫️</span>
+        <div class="service-card-title">Smoking Fireplace</div>
+        <p class="service-card-body">Smoke entering the room is a sign of a flue, draft, or structural issue. We diagnose the root cause — not just mask the symptom.</p>
+        <span class="service-card-link">Learn More →</span>
+      </div>
+    </div>
+    <div style="margin-top:50px;text-align:center">
+      <a href="#" onclick="showPage('contact');return false" class="btn-primary">Request a Repair Assessment ↗</a>
+    </div>
+  </div>
+</div>
+
+<!-- ══════════════════════════════════════════════════════════════════ -->
+<!-- INSTALLS PAGE                                                     -->
+<!-- ══════════════════════════════════════════════════════════════════ -->
+<div id="installs" class="page">
+  <div class="page-header">
+    <div class="page-header-label">Installations</div>
+    <h1 class="page-header-title">Wood Stove &amp; Fireplace<br><em style="color:var(--gold)">Installations</em></h1>
+    <p class="page-header-sub">Full installation service from permit application to final WETT inspection. Done right, done safely, done to code.</p>
+  </div>
+  <div class="section reveal">
+    <div class="two-col">
+      <div>
+        <div class="section-label">What We Install</div>
+        <h2 class="section-title">From Stove to<br><span>Full System</span></h2>
+        <p class="section-body">Whether you're adding a new wood stove to an existing home or installing a complete fireplace system in a new build, we handle every step. Ryan's WETT Technician certification means every installation meets or exceeds Canadian building codes and CSA B-365 standards.</p>
+        <ul class="info-list mt-24">
+          <li>Wood burning stoves and inserts</li>
+          <li>Factory-built and masonry fireplaces</li>
+          <li>Single and double-wall chimney systems</li>
+          <li>Heat shields and clearance solutions</li>
+          <li>Through-wall and through-ceiling chimney routing</li>
+          <li>Pellet stoves and venting</li>
+          <li>Exterior and interior chimney installations</li>
+        </ul>
+      </div>
+      <div>
+        <div class="dark-panel" style="margin-bottom:20px">
+          <div class="section-label">Available Rebates</div>
+          <h3 style="font-size:18px;font-weight:800;color:#fff;margin-bottom:16px">Save When You Upgrade</h3>
+          <div class="rebate-card" style="background:transparent;border:none;padding:10px 0;border-bottom:1px solid var(--white10)">
+            <div class="rebate-amount">$2,350</div>
+            <div><div class="rebate-title">Heat Pump Replacement</div><div class="rebate-body">CVRD program — replacing wood appliance with heat pump.</div></div>
+          </div>
+          <div class="rebate-card" style="background:transparent;border:none;padding:10px 0;border-bottom:1px solid var(--white10)">
+            <div class="rebate-amount">$1,050</div>
+            <div><div class="rebate-title">Pellet Appliance</div><div class="rebate-body">Replace woodstove with 2020+ EPA-certified pellet unit.</div></div>
+          </div>
+          <div class="rebate-card" style="background:transparent;border:none;padding:10px 0">
+            <div class="rebate-amount">$550</div>
+            <div><div class="rebate-title">New Wood Appliance</div><div class="rebate-body">Replace old uncertified stove with 2020+ EPA-certified unit.</div></div>
+          </div>
+          <p style="font-size:11px;color:rgba(255,255,255,0.3);margin-top:12px">CVRD &amp; RDN programs. Conditions apply. Ask us for details.</p>
+        </div>
+      </div>
+    </div>
+    <div style="margin-top:50px;text-align:center">
+      <a href="#" onclick="showPage('contact');return false" class="btn-primary">Get an Installation Quote ↗</a>
+    </div>
+  </div>
+</div>
+
+<!-- ══════════════════════════════════════════════════════════════════ -->
+<!-- SHOP PAGE                                                         -->
+<!-- ══════════════════════════════════════════════════════════════════ -->
+<div id="shop" class="page">
+  <div class="page-header">
+    <div class="page-header-label">Fireplace Shop</div>
+    <h1 class="page-header-title">Wood Stoves, Fireplaces<br><em style="color:var(--red)">&amp; Venting Products</em></h1>
+    <p class="page-header-sub">We carry a curated selection of cleaner-burning wood stoves, fireplaces, chimneys, and venting systems — products we trust and install ourselves.</p>
+  </div>
+  <div class="section reveal">
+    <div class="services-grid">
+      <div class="service-card">
+        <span class="service-card-icon">🔥</span>
+        <div class="service-card-title">Wood Burning Stoves</div>
+        <p class="service-card-body">EPA 2020-certified wood stoves offering high efficiency, low emissions, and beautiful design. Suitable for most home sizes and heat requirements across Vancouver Island.</p>
+        <span class="service-card-link">View Stoves →</span>
+      </div>
+      <div class="service-card">
+        <span class="service-card-icon">🏡</span>
+        <div class="service-card-title">Fireplaces</div>
+        <p class="service-card-body">Factory-built and zero-clearance fireplaces. We stock units that meet Canadian building codes — including CSA B-365 and NBC requirements.</p>
+        <span class="service-card-link">View Fireplaces →</span>
+      </div>
+      <div class="service-card">
+        <span class="service-card-icon">⬆️</span>
+        <div class="service-card-title">Chimney &amp; Venting</div>
+        <p class="service-card-body">Ventis double-wall insulated chimney pipe, pellet vent, and flexible liner systems. All products carry appropriate ULC/UL listings for Canadian use.</p>
+        <span class="service-card-link">View Venting →</span>
+      </div>
+    </div>
+    <div class="dark-panel mt-40 reveal">
+      <div class="section-label">Why Buy From Canadian Chimney</div>
+      <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:30px;margin-top:20px">
+        <div>
+          <div style="font-size:11px;font-weight:800;letter-spacing:0.1em;color:var(--gold);text-transform:uppercase;margin-bottom:8px">We Install What We Sell</div>
+          <div style="font-size:13px;line-height:1.65;color:rgba(255,255,255,0.45)">Every product in our shop is something we're confident installing and standing behind.</div>
+        </div>
+        <div>
+          <div style="font-size:11px;font-weight:800;letter-spacing:0.1em;color:var(--gold);text-transform:uppercase;margin-bottom:8px">Code Compliant</div>
+          <div style="font-size:13px;line-height:1.65;color:rgba(255,255,255,0.45)">All units meet or exceed Canadian code requirements, including CSA B-365 and NBC standards.</div>
+        </div>
+        <div>
+          <div style="font-size:11px;font-weight:800;letter-spacing:0.1em;color:var(--gold);text-transform:uppercase;margin-bottom:8px">Rebate Eligible</div>
+          <div style="font-size:13px;line-height:1.65;color:rgba(255,255,255,0.45)">Many of our stoves qualify for CVRD and RDN rebate programs. We help you navigate the process.</div>
+        </div>
+      </div>
+    </div>
+    <div style="margin-top:50px;text-align:center">
+      <a href="#" onclick="showPage('contact');return false" class="btn-primary">Enquire About Products ↗</a>
+    </div>
+  </div>
+</div>
+
+<!-- ══════════════════════════════════════════════════════════════════ -->
+<!-- FIRST NATIONS PAGE                                                -->
+<!-- ══════════════════════════════════════════════════════════════════ -->
+<div id="firstnations" class="page">
+  <div class="fn-hero">
+    <div style="max-width:700px">
+      <div class="page-header-label" style="margin-bottom:16px">Community Partnership</div>
+      <h1 style="font-size:clamp(28px,4vw,52px);font-weight:900;letter-spacing:-0.02em;line-height:1.05;color:#fff;margin-bottom:20px">
+        Serving First Nations<br><span style="color:var(--gold)">Communities with Respect</span>
+      </h1>
+      <p style="font-size:15px;line-height:1.8;color:rgba(255,255,255,0.55);max-width:580px">
+        Canadian Chimney operates on the traditional territories of the Cowichan, Snuneymuxw, Malahat, Penelakut, and other Coast Salish peoples. We are honoured to serve First Nations communities across Vancouver Island, and we approach every relationship with respect, reliability, and a long-term commitment.
+      </p>
+    </div>
+  </div>
+
+  <div class="section reveal">
+    <div class="section-label">Our Commitment</div>
+    <h2 class="section-title">Fire Has Always Been<br><span>Sacred</span></h2>
+    <p class="section-body">For thousands of years, fire has been central to the culture, ceremony, and daily life of First Nations peoples on Vancouver Island. We understand that maintaining safe, reliable heating systems in homes, band offices, and community buildings is not just a technical matter — it's a responsibility we take seriously.</p>
+
+    <div class="fn-values mt-40">
+      <div class="fn-value-card">
+        <div class="fn-value-icon">🤝</div>
+        <div class="fn-value-title">Relationship First</div>
+        <p class="fn-value-body">We work with band offices, housing coordinators, and community members directly. We understand the unique needs of community housing and are experienced navigating band administration processes.</p>
+      </div>
+      <div class="fn-value-card">
+        <div class="fn-value-icon">🛡️</div>
+        <div class="fn-value-title">Safety as Priority</div>
+        <p class="fn-value-body">Many homes in First Nations communities rely on wood heating as their primary heat source. Proper chimney maintenance and WETT-certified inspections are essential safety services — not optional extras.</p>
+      </div>
+      <div class="fn-value-card">
+        <div class="fn-value-icon">📋</div>
+        <div class="fn-value-title">Insurance &amp; Compliance</div>
+        <p class="fn-value-body">We provide WETT-certified inspections and documentation accepted by all major Canadian insurance carriers and band housing programs. We understand the specific requirements of on-reserve housing insurance.</p>
+      </div>
+      <div class="fn-value-card">
+        <div class="fn-value-icon">🌲</div>
+        <div class="fn-value-title">Sustainable Heating</div>
+        <p class="fn-value-body">We help communities transition to cleaner-burning, more efficient wood appliances — reducing emissions and fuel costs while maintaining the cultural connection to wood heat.</p>
+      </div>
+      <div class="fn-value-card">
+        <div class="fn-value-icon">💰</div>
+        <div class="fn-value-title">Rebate Navigation</div>
+        <p class="fn-value-body">We assist First Nations households and band offices in accessing available rebate programs for upgrading old wood appliances — maximizing the funding available to communities.</p>
+      </div>
+      <div class="fn-value-card">
+        <div class="fn-value-icon">📞</div>
+        <div class="fn-value-title">Responsive &amp; Reliable</div>
+        <p class="fn-value-body">We show up when we say we will. For communities that have been underserved by contractors, we understand that reliability matters as much as expertise.</p>
+      </div>
+    </div>
+
+    <div class="dark-panel mt-40 reveal">
+      <div class="two-col">
+        <div>
+          <div class="section-label">Communities We Serve</div>
+          <h3 style="font-size:22px;font-weight:800;color:#fff;margin-bottom:16px;line-height:1.2">Vancouver Island First Nations</h3>
+          <p style="font-size:13.5px;line-height:1.75;color:rgba(255,255,255,0.5);margin-bottom:16px">We have worked with First Nations communities throughout our service area and welcome relationships with band offices and housing departments. Our service territory covers:</p>
+          <ul class="info-list">
+            <li>Cowichan Tribes territory — Duncan and Cowichan Valley</li>
+            <li>Snuneymuxw First Nation territory — Nanaimo area</li>
+            <li>Malahat Nation — Shawnigan Lake region</li>
+            <li>Penelakut Tribe — Chemainus area</li>
+            <li>Halalt First Nation — Chemainus River area</li>
+            <li>Lake Cowichan First Nation</li>
+          </ul>
+        </div>
+        <div>
+          <div class="section-label">Working With Us</div>
+          <h3 style="font-size:22px;font-weight:800;color:#fff;margin-bottom:16px;line-height:1.2">Band Offices &amp;<br>Housing Departments</h3>
+          <p style="font-size:13.5px;line-height:1.75;color:rgba(255,255,255,0.5);margin-bottom:20px">We are set up to work directly with First Nations band offices and housing coordinators. We can provide:</p>
+          <div style="display:flex;flex-wrap:wrap;gap:6px">
+            <span class="tag">Bulk Service Agreements</span>
+            <span class="tag">Annual Inspection Programs</span>
+            <span class="tag">Priority Scheduling</span>
+            <span class="tag">Invoicing to Band Office</span>
+            <span class="tag">WETT Certificates</span>
+            <span class="tag">Written Reports</span>
+            <span class="tag">Rebate Documentation</span>
+          </div>
+          <div style="margin-top:24px">
+            <a href="#" onclick="showPage('contact');return false" class="btn-primary">Contact Us ↗</a>
+            <a href="tel:2508002251" class="btn-gold" style="margin-left:10px">(250) 800-2251</a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div style="margin-top:50px;background:var(--dark2);border:1px solid var(--gold40);padding:36px;text-align:center" class="reveal">
+      <div class="section-label" style="text-align:center">Land Acknowledgement</div>
+      <p style="font-size:14px;line-height:1.85;color:rgba(255,255,255,0.5);max-width:680px;margin:14px auto 0;font-style:italic">
+        "Canadian Chimney acknowledges that we live, work, and provide services on the unceded traditional territories of the Cowichan, Snuneymuxw, Malahat, Penelakut, and other Coast Salish peoples, whose connection to this land and its waters has existed since time immemorial. We are grateful for the opportunity to work in these communities."
+      </p>
+    </div>
+  </div>
+</div>
+
+<!-- ══════════════════════════════════════════════════════════════════ -->
+<!-- CONTACT PAGE                                                      -->
+<!-- ══════════════════════════════════════════════════════════════════ -->
+<div id="contact" class="page">
+  <div class="page-header">
+    <div class="page-header-label">Get In Touch</div>
+    <h1 class="page-header-title">Book a Service or<br><em style="color:var(--gold)">Ask Us Anything</em></h1>
+    <p class="page-header-sub">For fastest response, use the form below or email us directly. We typically respond within one business day.</p>
+  </div>
+  <div class="section reveal">
+    <div class="contact-grid">
+      <div>
+        <div class="section-label">Contact Information</div>
+        <div class="contact-info-item">
+          <div class="contact-info-icon">📍</div>
+          <div>
+            <div class="contact-info-label">Address</div>
+            <div class="contact-info-value">521 Short Close, Ladysmith, BC V9G 1P3</div>
+          </div>
+        </div>
+        <div class="contact-info-item">
+          <div class="contact-info-icon">📞</div>
+          <div>
+            <div class="contact-info-label">Ladysmith &amp; Nanaimo</div>
+            <div class="contact-info-value"><a href="tel:2508002251" style="color:#fff">(250) 800-2251</a></div>
+            <div class="contact-info-sub">Nanaimo, Ladysmith, Cedar, Saltair, Chemainus, Yellow Point, Cassidy</div>
+          </div>
+        </div>
+        <div class="contact-info-item">
+          <div class="contact-info-icon">📞</div>
+          <div>
+            <div class="contact-info-label">Shawnigan Lake &amp; Duncan</div>
+            <div class="contact-info-value"><a href="tel:7786500230" style="color:#fff">(778) 650-0230</a></div>
+            <div class="contact-info-sub">Duncan, Shawnigan Lake, Mill Bay, Cobble Hill, Cowichan Bay, Crofton</div>
+          </div>
+        </div>
+        <div class="contact-info-item">
+          <div class="contact-info-icon">✉️</div>
+          <div>
+            <div class="contact-info-label">Email</div>
+            <div class="contact-info-value"><a href="mailto:info@canadianchimney.com" style="color:var(--gold)">info@canadianchimney.com</a></div>
+          </div>
+        </div>
+        <div style="margin-top:30px">
+          <div class="section-label">Service Areas</div>
+          <div style="display:flex;flex-wrap:wrap;gap:6px;margin-top:12px">
+            <span class="tag">Ladysmith</span><span class="tag">Nanaimo</span><span class="tag">Cedar</span>
+            <span class="tag">Saltair</span><span class="tag">Chemainus</span><span class="tag">Duncan</span>
+            <span class="tag">Shawnigan Lake</span><span class="tag">Mill Bay</span><span class="tag">Cobble Hill</span>
+            <span class="tag">Cowichan Bay</span><span class="tag">Yellow Point</span><span class="tag">Cassidy</span>
+            <span class="tag">Crofton</span><span class="tag">Maple Bay</span><span class="tag">South Wellington</span>
+          </div>
+        </div>
+      </div>
+      <div>
+        <div class="section-label">Service Request Form</div>
+        <div class="contact-form mt-16">
+          <input type="text" placeholder="Your Name" autocomplete="name"/>
+          <input type="email" placeholder="Email Address" autocomplete="email"/>
+          <input type="tel" placeholder="Phone Number" autocomplete="tel"/>
+          <select>
+            <option value="" disabled selected>Service Required</option>
+            <option>Chimney Sweep / Cleaning</option>
+            <option>WETT Inspection</option>
+            <option>Chimney Repair</option>
+            <option>Leak Repair</option>
+            <option>Wood Stove Installation</option>
+            <option>Fireplace Installation</option>
+            <option>Damper Repair</option>
+            <option>Fireplace Shop Enquiry</option>
+            <option>First Nations / Band Office Enquiry</option>
+            <option>Other</option>
+          </select>
+          <input type="text" placeholder="City / Area (e.g. Nanaimo, Duncan)"/>
+          <textarea placeholder="Tell us about your chimney, stove, or fireplace — and what you need help with."></textarea>
+          <button class="btn-primary" style="width:100%;padding:16px;font-size:9px" onclick="alert('Thank you! We will be in touch within one business day.')">Send Request ↗</button>
+          <p style="font-size:11px;color:rgba(255,255,255,0.25);margin-top:10px;text-align:center">Or call us directly — we're happy to talk through your needs.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ══════════════════════════════════════════════════════════════════ -->
+<!-- FOOTER (shown on all pages except home)                           -->
+<!-- ══════════════════════════════════════════════════════════════════ -->
+<footer id="footer" style="display:none">
+  <div class="footer-grid">
+    <div>
+      <div style="margin-bottom:16px">
+        <div style="font-size:14px;font-weight:900;letter-spacing:0.15em;text-transform:uppercase;color:#fff">Canadian</div>
+        <div style="font-size:14px;font-weight:900;letter-spacing:0.15em;text-transform:uppercase;color:var(--gold)">Chimney</div>
+      </div>
+      <p style="font-size:12.5px;line-height:1.75;color:rgba(255,255,255,0.35);max-width:260px">WETT Certified chimney sweep, inspection, repair and fireplace installation specialists. Family-owned in Ladysmith, BC.</p>
+      <div style="margin-top:20px">
+        <img src="/mnt/user-data/uploads/WETT_Black_white_back.png" alt="WETT Certified" style="height:36px;filter:brightness(0) invert(1);opacity:0.5"/>
+      </div>
+    </div>
+    <div>
+      <div class="footer-col-title">Services</div>
+      <div class="footer-links">
+        <a href="#" onclick="showPage('sweeps');return false">Chimney Sweeps</a>
+        <a href="#" onclick="showPage('inspections');return false">WETT Inspections</a>
+        <a href="#" onclick="showPage('repairs');return false">Chimney Repairs</a>
+        <a href="#" onclick="showPage('repairs');return false">Leak Repairs</a>
+        <a href="#" onclick="showPage('installs');return false">Wood Stove Installations</a>
+        <a href="#" onclick="showPage('installs');return false">Fireplace Installations</a>
+      </div>
+    </div>
+    <div>
+      <div class="footer-col-title">Service Areas</div>
+      <div class="footer-links">
+        <a href="#">Ladysmith</a>
+        <a href="#">Nanaimo</a>
+        <a href="#">Cowichan Valley</a>
+        <a href="#">Shawnigan Lake</a>
+        <a href="#">Duncan</a>
+        <a href="#">Chemainus</a>
+        <a href="#" onclick="showPage('firstnations');return false" style="color:var(--gold)">First Nations Communities</a>
+      </div>
+    </div>
+    <div>
+      <div class="footer-col-title">Contact</div>
+      <div class="footer-links">
+        <a href="tel:2508002251">(250) 800-2251 — Nanaimo / Ladysmith</a>
+        <a href="tel:7786500230">(778) 650-0230 — Shawnigan / Duncan</a>
+        <a href="mailto:info@canadianchimney.com">info@canadianchimney.com</a>
+      </div>
+      <div style="margin-top:20px">
+        <a href="#" onclick="showPage('contact');return false" class="btn-primary" style="font-size:8px;padding:11px 18px">Book Service ↗</a>
+      </div>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <div class="footer-bottom-left">© 2025 Canadian Chimney. All rights reserved. Ladysmith, BC, Canada.</div>
+    <div class="footer-bottom-right">WETT Certified · Family Owned &amp; Operated · Vancouver Island, BC</div>
+  </div>
+</footer>
+
+<!-- ══════════════════════════════════════════════════════════════════ -->
+<!-- JAVASCRIPT                                                        -->
+<!-- ══════════════════════════════════════════════════════════════════ -->
+<script>
+// ── PAGE ROUTER ───────────────────────────────────────────────────────────────
+function showPage(id) {
+  document.querySelectorAll('.page').forEach(p => { p.classList.remove('active'); p.style.display='none'; });
+  document.querySelectorAll('.nav-links a').forEach(a => a.classList.remove('active'));
+  const pg = document.getElementById(id);
+  if (pg) { pg.style.display = 'block'; setTimeout(()=>pg.classList.add('active'), 10); }
+  const navEl = document.getElementById('nav-'+id);
+  if (navEl) navEl.classList.add('active');
+  document.getElementById('footer').style.display = id === 'home' ? 'none' : 'block';
+  window.scrollTo(0, 0);
+  initReveal();
+}
+
+function toggleMenu() {
+  document.getElementById('mobileMenu').classList.toggle('open');
+}
+
+// ── CURSOR ────────────────────────────────────────────────────────────────────
+const cur = document.getElementById('cursor');
+document.addEventListener('mousemove', e => {
+  cur.style.left = e.clientX + 'px';
+  cur.style.top  = e.clientY + 'px';
+});
+document.addEventListener('mouseenter', () => cur.style.opacity = '1');
+document.addEventListener('mouseleave', () => cur.style.opacity = '0');
+
+// ── SCROLL REVEAL ─────────────────────────────────────────────────────────────
+function initReveal() {
+  const els = document.querySelectorAll('.reveal');
+  const obs = new IntersectionObserver(entries => {
+    entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('visible'); obs.unobserve(e.target); } });
+  }, { threshold: 0.1 });
+  els.forEach(el => obs.observe(el));
+}
+initReveal();
+
+// ── FAQ ───────────────────────────────────────────────────────────────────────
+document.addEventListener('click', e => {
+  const q = e.target.closest('.faq-q');
+  if (!q) return;
+  const item = q.closest('.faq-item');
+  item.classList.toggle('open');
+});
+
+// ── HOME CANVAS FLAME + SMOKE + SERVICES ─────────────────────────────────────
+const canvas = document.getElementById('homeCanvas');
+const ctx    = canvas.getContext('2d');
+
+function resize() {
+  canvas.width  = window.innerWidth;
+  canvas.height = window.innerHeight;
+}
+resize();
+window.addEventListener('resize', resize);
+
+const W = () => canvas.width;
+const H = () => canvas.height;
+const CX = () => W() / 2;
+const FLOOR_Y = () => H() - 92;
+
+const SERVICES = [
+  'CHIMNEY SWEEPS','WETT INSPECTIONS','CHIMNEY REPAIRS',
+  'INSTALLATIONS','FIREPLACE SHOP','MASONRY REPAIR',
+  'LEAK REPAIRS','WOOD STOVES','DAMPER REPAIRS','WETT CERTIFIED'
+];
+
+// Smoke particle
+class SmokeParticle {
+  constructor(x, y, isSvc, idx) {
+    this.x = x + (Math.random()-.5)*26;
+    this.y = y;
+    this.vx = (Math.random()-.5)*0.5;
+    this.vy = -(0.45 + Math.random()*0.65);
+    this.isSvc = isSvc; this.idx = idx;
+    this.life = 0;
+    this.maxLife = isSvc ? 270+Math.random()*70 : 95+Math.random()*65;
+    this.r      = isSvc ? 0 : 9+Math.random()*16;
+    this.growth = isSvc ? 0 : 0.14+Math.random()*0.22;
+    this.alpha  = isSvc ? 0 : 0.10+Math.random()*0.09;
+    this.tAlpha = isSvc ? 0.86 : this.alpha;
+    this.wob    = Math.random()*Math.PI*2;
+    this.wobSpd = 0.010+Math.random()*0.016;
+  }
+  update() {
+    this.life++; this.wob += this.wobSpd;
+    this.x += this.vx + Math.sin(this.wob)*0.35;
+    this.y += this.vy;
+    if (this.isSvc) {
+      const fi=45, fo=58;
+      if (this.life<fi) this.alpha=(this.life/fi)*this.tAlpha;
+      else if (this.life>this.maxLife-fo) this.alpha=Math.max(0,((this.maxLife-this.life)/fo)*this.tAlpha);
+      else this.alpha=this.tAlpha;
+    } else {
+      this.r += this.growth;
+      const fs = this.maxLife*0.42;
+      if (this.life>fs) this.alpha=this.tAlpha*(1-(this.life-fs)/(this.maxLife-fs));
+    }
+    return this.life<this.maxLife && this.alpha>0;
+  }
+  draw() {
+    if (this.isSvc) {
+      const svc=SERVICES[this.idx%SERVICES.length];
+      const isGold=this.idx%2===1;
+      const blur=this.alpha<0.28?(0.28-this.alpha)*14:0;
+      ctx.save(); ctx.globalAlpha=Math.max(0,this.alpha);
+      if (blur>0.3) ctx.filter=`blur(${blur.toFixed(1)}px)`;
+      ctx.font="700 11px 'Helvetica Neue',Helvetica,Arial,sans-serif";
+      ctx.textAlign='center'; ctx.textBaseline='middle';
+      ctx.fillStyle=isGold?'#CA912B':'rgba(255,255,255,0.88)';
+      ctx.fillText(svc,this.x,this.y);
+      ctx.filter='none'; ctx.restore();
+    } else {
+      ctx.save(); ctx.globalAlpha=Math.max(0,this.alpha);
+      const g=ctx.createRadialGradient(this.x,this.y,0,this.x,this.y,this.r);
+      g.addColorStop(0,'rgba(175,155,135,0.52)');
+      g.addColorStop(.5,'rgba(130,110,90,0.20)');
+      g.addColorStop(1,'rgba(90,75,60,0)');
+      ctx.fillStyle=g; ctx.beginPath(); ctx.arc(this.x,this.y,this.r,0,Math.PI*2); ctx.fill();
+      ctx.restore();
+    }
+  }
+}
+
+class Spark {
+  constructor(x,y) {
+    const a=-(Math.PI*0.25+Math.random()*Math.PI*0.5);
+    const spd=1.0+Math.random()*2.5;
+    this.x=x+(Math.random()-.5)*38; this.y=y;
+    this.vx=Math.cos(a)*spd*(Math.random()>.5?1:-1);
+    this.vy=Math.sin(a)*spd;
+    this.life=0; this.maxLife=26+Math.random()*42;
+    this.size=0.6+Math.random()*1.6;
+    this.color=['#FFE080','#FF9030','#ED1C24','#FFAA40','#FF6010'][Math.floor(Math.random()*5)];
+    this.g=0.05;
+  }
+  update() { this.life++; this.x+=this.vx; this.y+=this.vy; this.vy+=this.g; this.vx*=0.97; return this.life<this.maxLife; }
+  draw() {
+    const a=1-this.life/this.maxLife;
+    ctx.save(); ctx.globalAlpha=a*a; ctx.fillStyle=this.color;
+    ctx.beginPath(); ctx.arc(this.x,this.y,this.size*a+0.3,0,Math.PI*2); ctx.fill();
+    ctx.restore();
+  }
+}
+
+// Flame path helper
+function flamePath(bx, floorY, halfW, height, tipOX, bellyMult, baseRound) {
+  const tipX  = bx + tipOX;
+  const tipY  = floorY - height;
+  const bellyY = floorY - height*0.40;
+  const bellyHW = halfW*bellyMult;
+  const shdY   = floorY - height*0.72;
+  const shdHW  = halfW*0.25;
+  ctx.beginPath();
+  ctx.moveTo(bx+halfW, floorY);
+  ctx.bezierCurveTo(bx+bellyHW, bellyY+5, tipX+shdHW, shdY+4, tipX+2, tipY+10);
+  ctx.quadraticCurveTo(tipX, tipY-3, tipX-2, tipY+10);
+  ctx.bezierCurveTo(tipX-shdHW, shdY+4, bx-bellyHW, bellyY+5, bx-halfW, floorY);
+  ctx.quadraticCurveTo(bx, floorY+baseRound, bx+halfW, floorY);
+  ctx.closePath();
+}
+
+function drawFinger(t, cfg, floorY) {
+  const {bx, baseH, bw, phase, bellyMult, baseRound, colors} = cfg;
+  const breath = 1.0 + Math.sin(t*cfg.breathFreq + phase)*cfg.breathAmt;
+  const height = baseH * breath;
+  const sway = Math.sin(t*cfg.swayFreq+phase)*cfg.swayAmp + Math.sin(t*cfg.swayFreq*1.7+phase*1.3)*cfg.swayAmp*0.35;
+  const tipOX = sway * cfg.tipLean;
+
+  // Glow
+  ctx.save(); ctx.filter='blur(14px)'; ctx.globalAlpha=0.22; ctx.fillStyle=colors.glow;
+  flamePath(bx,floorY,bw*1.12,height,tipOX,bellyMult*1.1,baseRound);
+  ctx.fill(); ctx.filter='none'; ctx.restore();
+
+  // Layer 1
+  { const g=ctx.createLinearGradient(bx,floorY,bx+tipOX,floorY-height);
+    g.addColorStop(0,colors.c0);g.addColorStop(0.18,colors.c1);g.addColorStop(0.45,colors.c2);g.addColorStop(0.75,colors.c3);g.addColorStop(1,colors.c4);
+    ctx.save();ctx.globalAlpha=0.85;ctx.fillStyle=g;
+    flamePath(bx,floorY,bw,height,tipOX,bellyMult,baseRound);
+    ctx.fill();ctx.restore(); }
+  // Layer 2
+  { const h2=height*0.79,w2=bw*0.65;
+    const g=ctx.createLinearGradient(bx,floorY,bx+tipOX*0.8,floorY-h2);
+    g.addColorStop(0,colors.i0);g.addColorStop(0.28,colors.i1);g.addColorStop(0.65,colors.i2);g.addColorStop(1,colors.i3);
+    ctx.save();ctx.globalAlpha=0.90;ctx.fillStyle=g;
+    flamePath(bx,floorY,w2,h2,tipOX*0.75,bellyMult*0.95,baseRound*0.8);
+    ctx.fill();ctx.restore(); }
+  // Layer 3
+  { const h3=height*0.56,w3=bw*0.39;
+    const g=ctx.createLinearGradient(bx,floorY,bx+tipOX*0.55,floorY-h3);
+    g.addColorStop(0,'#FF8820');g.addColorStop(0.3,'#FF6018');g.addColorStop(0.72,'#FFAA30');g.addColorStop(1,'rgba(255,220,80,0)');
+    ctx.save();ctx.globalAlpha=0.88;ctx.fillStyle=g;
+    flamePath(bx,floorY,w3,h3,tipOX*0.5,bellyMult*0.88,baseRound*0.6);
+    ctx.fill();ctx.restore(); }
+  // Layer 4 core
+  { const h4=height*0.33,w4=bw*0.16;
+    const g=ctx.createLinearGradient(bx,floorY,bx+tipOX*0.3,floorY-h4);
+    g.addColorStop(0,'#FFF5C0');g.addColorStop(0.5,'#FFE060');g.addColorStop(1,'rgba(255,210,50,0)');
+    ctx.save();ctx.globalAlpha=0.92;ctx.fillStyle=g;
+    flamePath(bx,floorY,w4,h4,tipOX*0.25,1.08,baseRound*0.4);
+    ctx.fill();ctx.restore(); }
+}
+
+const FINGERS = [
+  { ox:-28, baseH:82, bw:14, phase:0.35, bellyMult:1.45, baseRound:5, tipLean:1.2, swayAmp:6, swayFreq:1.6, breathFreq:1.1, breathAmt:0.055,
+    colors:{ glow:'#B04010', c0:'rgba(145,48,6,0.95)',c1:'#C05510',c2:'#D56818',c3:'rgba(185,78,18,0.55)',c4:'rgba(150,55,10,0)', i0:'#B85814',i1:'#CC6818',i2:'rgba(205,95,22,0.68)',i3:'rgba(190,130,40,0)' }},
+  { ox:0,   baseH:108, bw:30, phase:0.0,  bellyMult:1.22, baseRound:4, tipLean:0.6, swayAmp:5, swayFreq:1.1, breathFreq:0.7,  breathAmt:0.07,
+    colors:{ glow:'#C42810', c0:'rgba(175,24,6,0.95)',c1:'#CC2E14',c2:'#E81A20',c3:'rgba(205,50,15,0.52)',c4:'rgba(170,50,10,0)', i0:'#CC2E14',i1:'#E83020',i2:'rgba(248,78,25,0.70)',i3:'rgba(255,145,40,0)' }},
+  { ox:26,  baseH:90,  bw:13, phase:0.72, bellyMult:1.30, baseRound:3, tipLean:1.1, swayAmp:4.5,swayFreq:1.35,breathFreq:0.95, breathAmt:0.06,
+    colors:{ glow:'#B84A14', c0:'rgba(150,52,8,0.95)',c1:'#C06015',c2:'#D47020',c3:'rgba(198,82,20,0.55)',c4:'rgba(158,55,10,0)', i0:'#BC5C18',i1:'#D07020',i2:'rgba(215,105,28,0.68)',i3:'rgba(195,138,45,0)' }}
+];
+
+function drawBg(t, cx, floorY) {
+  ctx.fillStyle='#050505'; ctx.fillRect(0,0,W(),H());
+  const ag=ctx.createRadialGradient(cx,floorY+8,5,cx,floorY+8,H()*0.65);
+  ag.addColorStop(0,`rgba(120,28,6,${0.09+Math.sin(t*0.65)*0.025})`);
+  ag.addColorStop(1,'rgba(0,0,0,0)');
+  ctx.fillStyle=ag; ctx.fillRect(0,0,W(),H());
+}
+
+function drawFloor(t, cx, floorY) {
+  const og=ctx.createRadialGradient(cx,floorY+2,0,cx,floorY+2,110);
+  og.addColorStop(0,`rgba(230,80,10,${0.18+Math.sin(t*0.9)*0.04})`);
+  og.addColorStop(0.3,`rgba(180,45,8,${0.10+Math.sin(t*1.1)*0.03})`);
+  og.addColorStop(0.7,'rgba(100,20,4,0.04)'); og.addColorStop(1,'rgba(0,0,0,0)');
+  ctx.fillStyle=og; ctx.beginPath(); ctx.ellipse(cx,floorY+2,110,18,0,0,Math.PI*2); ctx.fill();
+
+  const ig=ctx.createRadialGradient(cx,floorY,0,cx,floorY,55);
+  ig.addColorStop(0,`rgba(255,120,20,${0.32+Math.sin(t*1.8)*0.06})`);
+  ig.addColorStop(0.25,`rgba(230,70,10,${0.22+Math.sin(t*1.3+1)*0.05})`);
+  ig.addColorStop(0.6,'rgba(160,35,5,0.08)'); ig.addColorStop(1,'rgba(0,0,0,0)');
+  ctx.fillStyle=ig; ctx.beginPath(); ctx.ellipse(cx,floorY,55,10,0,0,Math.PI*2); ctx.fill();
+
+  ctx.save(); ctx.strokeStyle='rgba(255,255,255,0.42)'; ctx.lineWidth=1.1; ctx.lineCap='round';
+  ctx.beginPath(); ctx.moveTo(cx-88,floorY+1); ctx.lineTo(cx-12,floorY+1); ctx.stroke();
+  ctx.beginPath(); ctx.moveTo(cx+12,floorY+1); ctx.lineTo(cx+88,floorY+1); ctx.stroke();
+  ctx.restore();
+
+  const embers=[
+    {x:cx-18,r:1.8,a:0.7,f:2.2},{x:cx-32,r:1.2,a:0.5,f:1.7},{x:cx-44,r:1.0,a:0.4,f:3.1},
+    {x:cx+20,r:1.6,a:0.65,f:1.9},{x:cx+36,r:1.1,a:0.45,f:2.6},{x:cx+8,r:2.0,a:0.75,f:1.4},
+    {x:cx-8,r:1.4,a:0.6,f:2.9},{x:cx+48,r:0.9,a:0.35,f:2.3},
+  ];
+  embers.forEach(e=>{
+    const alpha=e.a*(0.6+Math.sin(t*e.f+e.x)*0.4);
+    ctx.save(); ctx.globalAlpha=alpha;
+    const eg=ctx.createRadialGradient(e.x,floorY,0,e.x,floorY,e.r*2.5);
+    eg.addColorStop(0,'#FFF5C0'); eg.addColorStop(0.4,'#FF8820'); eg.addColorStop(1,'rgba(200,40,0,0)');
+    ctx.fillStyle=eg; ctx.beginPath(); ctx.arc(e.x,floorY,e.r*2.5,0,Math.PI*2); ctx.fill();
+    ctx.restore();
+  });
+}
+
+let particles=[], sparks=[], frame=0, svcQ=0, lastSvcF=0;
+const SVC_INT=148;
+
+function homeLoop() {
+  // Only run when home page visible
+  if (document.getElementById('home').classList.contains('active')) {
+    const t=frame*0.016;
+    const cx=CX(), floorY=FLOOR_Y();
+
+    drawBg(t,cx,floorY);
+    particles.filter(p=>!p.isSvc).forEach(p=>p.draw());
+
+    FINGERS.forEach(f=>f.bx=cx+f.ox);
+    [0,2,1].forEach(i=>drawFinger(t,FINGERS[i],floorY));
+
+    drawFloor(t,cx,floorY);
+    sparks.forEach(s=>s.draw());
+    particles.filter(p=>p.isSvc).forEach(p=>p.draw());
+
+    if(frame%3===0) particles.push(new SmokeParticle(cx+(Math.random()-.5)*28,floorY-130,false,0));
+    if(frame%5===0) particles.push(new SmokeParticle(cx+(Math.random()-.5)*20,floorY-145,false,0));
+    if(frame%8===0) particles.push(new SmokeParticle(cx+(Math.random()-.5)*14,floorY-158,false,0));
+    if(Math.random()<0.024){ for(let i=0;i<2+Math.floor(Math.random()*4);i++) sparks.push(new Spark(cx+(Math.random()-.5)*48,floorY-8)); }
+    if(frame-lastSvcF>SVC_INT){ particles.push(new SmokeParticle(cx,floorY-185,true,svcQ++)); lastSvcF=frame; }
+
+    particles=particles.filter(p=>p.update());
+    sparks=sparks.filter(s=>s.update());
+    frame++;
+  }
+  requestAnimationFrame(homeLoop);
+}
+homeLoop();
+</script>
+</body>
+</html>
